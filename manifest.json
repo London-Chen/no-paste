@@ -1,0 +1,10 @@
+{
+	"id": "no-paste",
+	"name": "No Paste",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Blocks paste actions in Markdown editors while the plugin is enabled.",
+	"author": "观自",
+	"authorUrl": "",
+	"isDesktopOnly": true
+}
