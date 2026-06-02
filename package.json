@@ -1,6 +1,6 @@
 {
 	"name": "no-paste",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Blocks paste actions in Obsidian Markdown editors while the plugin is enabled.",
 	"main": "main.js",
 	"type": "module",
